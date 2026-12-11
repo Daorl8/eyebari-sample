@@ -125,13 +125,13 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
 .led .lede + p{ margin-top:10px; }
 .steps{ margin-top:22px; display:grid; gap:10px; counter-reset:st; }
 .steps li{ position:relative; padding:14px 16px 14px 54px; background:var(--mist); border:1px solid var(--line); border-radius:var(--r); font-weight:600; color:var(--ink); counter-increment:st; }
-.steps li::before{ content:counter(st,decimal-leading-zero); position:absolute; left:16px; top:14px; font-family:var(--display); font-weight:400; font-variant-numeric:lining-nums; color:var(--violet); }
+.steps li::before{ content:counter(st,decimal-leading-zero); position:absolute; left:16px; top:14px; font-family:var(--sans); font-size:.9rem; font-weight:700; font-variant-numeric:tabular-nums; color:var(--violet); }
 .plus{ margin-top:16px; font-weight:600; color:var(--violet); }
-.note{ padding:24px 22px; background:var(--lilac); border:1px solid var(--line); border-left:3px solid var(--violet); border-radius:var(--r); }
-.note h3{ font-size:1.05rem; font-weight:700; color:var(--ink); }
+.note{ padding:24px 22px; background:var(--white); border:1px solid var(--line); border-radius:var(--r); }
+.note h3{ font-size:1rem; font-weight:700; color:var(--body); }
 .note ol{ margin-top:12px; display:grid; gap:10px; counter-reset:nt; }
 .note li{ position:relative; padding-left:26px; font-size:.95rem; counter-increment:nt; }
-.note li::before{ content:counter(nt); position:absolute; left:0; top:0; font-weight:700; color:var(--violet); }
+.note li::before{ content:counter(nt); position:absolute; left:0; top:0; font-weight:700; color:var(--soft); }
 .care{ margin-top:clamp(32px,5vw,48px); max-width:44em; color:var(--soft); }
 
 /* 가격 */
@@ -289,7 +289,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
         <p class="lede">LED속눈썹 연장시 LED램프와, LED전용글루를 이용하여 램프의 가시광선으로 큐어링하여 글루를 굳히는 방식입니다.</p>
         <p>쉽게 말하면, 손톱 젤 네일을 생각해주세요</p>
         <ol class="steps"><li>차광패치 사용한 후 LED연장을 진행한다.</li><li>램프를 통해 빛을 조사한다</li></ol>
-        <p class="plus">어떤 연장이든 LED추가로 가능</p>
+        <p class="plus">어떤 연장이든 <span class="nw">LED추가로 가능</span></p>
       </div>
       <aside class="note reveal" aria-labelledby="note-h">
         <h3 id="note-h">LED연장 전에 확인해 주세요</h3>
@@ -317,20 +317,20 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
           <li><span>플랫모 네추럴연장</span><b>50,000원</b></li>
           <li><span>마스카라연장</span><b>60,000원</b></li>
           <li><span>볼륨연장</span><b>65,000원</b></li>
-          <li><span>LED연장 추가<small>어떤 연장이든 LED추가로 가능</small></span><b>+25,000원</b></li>
+          <li><span>LED연장 추가<small>어떤 연장이든 <span class="nw">LED추가로 가능</span></small></span><b>+25,000원</b></li>
         </ul></div>
         <div class="mbox"><h3><span>PERM</span>펌</h3><ul class="mlist">
           <li><span>노글루펌</span><b>35,000원</b></li>
           <li><span>클리닉펌 · 틴팅펌</span><b>45,000원</b></li>
-          <li><span>바리네3종set<small>노글루펌+클리닉펌+틴팅펌</small></span><b>50,000원</b></li>
+          <li><span>바리네3종set<small><span class="nw">노글루펌+클리닉펌+틴팅펌</span></small></span><b>50,000원</b></li>
         </ul></div>
         <div class="mbox"><h3><span>MORE</span>왁싱 · 그 밖의 시술</h3><ul class="mlist">
-          <li><span>슈가링 · 하드왁싱</span><b class="ask">예약 시 안내</b></li>
+          <li><span>슈가링 · 하드왁싱<small>EYEBARI는 슈가링 | 하드왁싱 <span class="nw">전문 시술합니다.</span></small></span><b class="ask">예약 시 안내</b></li>
           <li><span>펌포인트연장</span><b class="ask">예약 시 안내</b></li>
           <li><span>애니메연장</span><b class="ask">예약 시 안내</b></li>
         </ul></div>
       </div>
-      <div class="mnote"><p>가격은 사장님 블로그에 안내된 정가 기준이에요. 왁싱 · 그 밖의 시술 가격은 네이버 예약이나 카톡으로 확인해 주세요.</p><p><span class="nw">20:00~24:00</span>까지는 야간비용 5000원+ 해서 받습니다!</p></div>
+      <div class="mnote"><p>가격은 정가 기준이에요. 왁싱 · 그 밖의 시술 가격은 네이버 예약이나 카톡으로 <span class="nw">확인해 주세요.</span></p></div>
     </div>
   </section>
 
@@ -380,7 +380,7 @@ section[id]{ scroll-margin-top:calc(var(--head) + 10px); }
         <h2 class="h2" id="vi-h"><span class="en">Visit</span>오시는 길</h2>
         <dl class="info">
           <div class="row"><dt>주소</dt><dd>대전 서구 문정로2번길 51 <span class="nw">시티빌3차 112호 아이바리</span><small>네네치킨 옆 문으로 들어오셔서 직진하면 매장 위치하고 있습니다.</small></dd></div>
-          <div class="row"><dt>자차</dt><dd>네비게이션에 <span class="nw">대전 서구 탄방동 638을</span> 검색해 주세요.<small>주차는 건물 내 방문객 주차장을 무료로 이용하실 수 있습니다.</small></dd></div>
+          <div class="row"><dt>자차</dt><dd>네비게이션에 <span class="nw">대전 서구 탄방동 638을</span> <span class="nw">검색해 주세요.</span><small>주차는 건물 내 방문객 주차장을 무료로 이용하실 수 있습니다.</small></dd></div>
           <div class="row"><dt>대중교통</dt><dd><span class="ways"><span>지하철 탄방역 1번 출구 <span class="nw">도보 4분 (313m)</span></span><span>버스 둔산동 방면 '개나리아파트' 정류장 하차 <span class="nw">도보 1분 (107m)</span></span><span>서대전 방면 '탄방네거리' 정류장 하차 후 맞은편 이동 <span class="nw">도보 6분 (391m)</span></span></span></dd></div>
           <div class="row"><dt>시간</dt><dd>매일 <span class="nw">00:00 - 24:00</span> · 연중무휴<small><span class="nw">20:00~24:00</span>까지는 야간비용 5000원+</small></dd></div>
           <div class="row"><dt>문의</dt><dd><a href="tel:050713357905">0507-1335-7905</a> · <a href="https://pf.kakao.com/_JwmQn" target="_blank" rel="noopener">카카오톡채널</a></dd></div>
